@@ -1,0 +1,23 @@
+.book-cover{
+    height: 220px;
+    object-fit: cover;
+}
+
+.book-card{
+    transition: .3s;
+}
+
+.book-card:hover{
+    transform: translateY(-8px);
+}
+
+/* DARK MODE */
+body.dark {
+    background: #121212;
+    color: #fff;
+}
+
+body.dark .card{
+    background: #1f1f1f;
+    color: #fff;
+}
